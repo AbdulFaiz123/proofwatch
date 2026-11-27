@@ -1,0 +1,226 @@
+{
+  "site": {
+    "title": "ProofWatch",
+    "description": "Major mathematics and theoretical computer science results made by or with AI, and how well verified each one is.",
+    "url": "https://abdulfaiz123.github.io/proofwatch/",
+    "repo": "AbdulFaiz123/proofwatch",
+    "lastUpdated": "2026-11-27"
+  },
+  "results": [
+    {
+      "id": "vp-neq-vnp",
+      "title": "VP ≠ VNP",
+      "titleMath": "$\\mathsf{VP} \\neq \\mathsf{VNP}$",
+      "summary": "Reported proofs that some families of polynomials are fundamentally harder to compute than they are to describe. This is the algebraic cousin of the famous P versus NP question.",
+      "whyItMatters": "It would be a central lower bound in complexity theory: a proof that certain computations cannot be done efficiently by arithmetic circuits.",
+      "field": "algebraic complexity",
+      "problemAge": "TODO",
+      "aiInvolvement": "TODO",
+      "who": {
+        "labs": ["OpenAI", "Anthropic"],
+        "model": "TODO",
+        "humans": ["TODO"]
+      },
+      "dateReported": "2026-11-25",
+      "status": "reported",
+      "disputed": { "flag": false, "reason": "", "url": "" },
+      "sources": [
+        {
+          "type": "blog",
+          "title": "Scott Aaronson, “HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT” (Shtetl-Optimized)",
+          "url": "https://scottaaronson.blog/?p=10379",
+          "date": "2026-11-25",
+          "supports": "reported"
+        }
+      ],
+      "timeline": [
+        { "date": "2026-11-25", "status": "reported", "note": "Mentioned on Shtetl-Optimized as proved by both OpenAI and Anthropic." }
+      ]
+    },
+    {
+      "id": "matrix-multiplication-exponent",
+      "title": "The matrix multiplication exponent ω equals exactly 9/4",
+      "titleMath": "The matrix multiplication exponent is exactly $\\omega = 9/4$",
+      "summary": "OpenAI is reported to claim that the fastest possible way to multiply two $n \\times n$ matrices takes about $n^{9/4} = n^{2.25}$ steps. The new part is a matching lower bound: no method can do essentially better.",
+      "whyItMatters": "Matrix multiplication sits inside a huge number of algorithms, and the true value of $\\omega$ has been a central open question about how fast they can be.",
+      "field": "algebraic complexity",
+      "problemAge": "Studied since the late 1960s",
+      "aiInvolvement": "TODO",
+      "who": {
+        "labs": ["OpenAI"],
+        "model": "TODO",
+        "humans": ["TODO"]
+      },
+      "dateReported": "2026-11-25",
+      "status": "reported",
+      "disputed": { "flag": false, "reason": "", "url": "" },
+      "sources": [
+        {
+          "type": "blog",
+          "title": "Scott Aaronson, “HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT” (Shtetl-Optimized)",
+          "url": "https://scottaaronson.blog/?p=10379",
+          "date": "2026-11-25",
+          "supports": "reported"
+        }
+      ],
+      "timeline": [
+        { "date": "2026-11-25", "status": "reported", "note": "Mentioned on Shtetl-Optimized as claimed by OpenAI." }
+      ]
+    },
+    {
+      "id": "fourier-transform-linear-gates",
+      "title": "Matching bounds on linear gates for the Fourier transform",
+      "titleMath": "Matching bounds on linear gates for the Fourier transform: $N(\\log N)^{1/2+o(1)}$",
+      "summary": "A reported OpenAI paper pins down how many basic linear operations are needed to compute the Fourier transform of $N$ numbers: about $N(\\log N)^{1/2+o(1)}$. It gives both a faster method and a proof that you cannot do essentially better.",
+      "whyItMatters": "The Fourier transform is used throughout signal processing and computing, and the standard fast algorithm (the FFT) uses on the order of $N \\log N$ operations.",
+      "field": "algebraic complexity",
+      "problemAge": "TODO",
+      "aiInvolvement": "TODO",
+      "who": {
+        "labs": ["OpenAI"],
+        "model": "TODO",
+        "humans": ["TODO"]
+      },
+      "dateReported": "2026-11-25",
+      "status": "reported",
+      "disputed": { "flag": false, "reason": "", "url": "" },
+      "sources": [
+        {
+          "type": "blog",
+          "title": "Scott Aaronson, “HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT” (Shtetl-Optimized)",
+          "url": "https://scottaaronson.blog/?p=10379",
+          "date": "2026-11-25",
+          "supports": "reported"
+        }
+      ],
+      "timeline": [
+        { "date": "2026-11-25", "status": "reported", "note": "Mentioned on Shtetl-Optimized as an OpenAI release." }
+      ]
+    },
+    {
+      "id": "riemann-hypothesis",
+      "title": "A proof of the Riemann Hypothesis",
+      "titleMath": "A proof of the Riemann Hypothesis",
+      "summary": "Alpöge, with Anthropic, is reported to have proved the Riemann Hypothesis. It says that all the non-trivial zeros of the Riemann zeta function lie on one line, $\\mathrm{Re}(s) = \\tfrac12$.",
+      "whyItMatters": "The zeros of the zeta function control how prime numbers are spread out, and many theorems in number theory have been proved only on the assumption that the hypothesis is true.",
+      "field": "number theory",
+      "problemAge": "Open since 1859",
+      "aiInvolvement": "TODO",
+      "who": {
+        "labs": ["Anthropic"],
+        "model": "TODO",
+        "humans": ["Alpöge"]
+      },
+      "dateReported": "2026-11-25",
+      "status": "reported",
+      "disputed": { "flag": false, "reason": "", "url": "" },
+      "sources": [
+        {
+          "type": "blog",
+          "title": "Scott Aaronson, “HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT” (Shtetl-Optimized)",
+          "url": "https://scottaaronson.blog/?p=10379",
+          "date": "2026-11-25",
+          "supports": "reported"
+        }
+      ],
+      "timeline": [
+        { "date": "2026-11-25", "status": "reported", "note": "Mentioned on Shtetl-Optimized as an Alpöge/Anthropic proof." }
+      ]
+    },
+    {
+      "id": "qip2-equals-pspace",
+      "title": "QIP(2) = PSPACE",
+      "titleMath": "$\\mathsf{QIP}(2) = \\mathsf{PSPACE}$",
+      "summary": "A preprint by Yupan Liu, written with AI help, is reported to show that quantum proof systems with just two messages are as powerful as ones with many messages. Both capture exactly the problems solvable with a polynomial amount of memory.",
+      "whyItMatters": "It would settle how much power two-message quantum interactive proofs have, a basic question about what quantum communication adds to verification.",
+      "field": "quantum complexity",
+      "problemAge": "TODO",
+      "aiInvolvement": "AI-assisted",
+      "who": {
+        "labs": ["TODO"],
+        "model": "TODO",
+        "humans": ["Yupan Liu"]
+      },
+      "dateReported": "2026-11-25",
+      "status": "reported",
+      "disputed": { "flag": false, "reason": "", "url": "" },
+      "sources": [
+        {
+          "type": "blog",
+          "title": "Scott Aaronson, “HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT” (Shtetl-Optimized)",
+          "url": "https://scottaaronson.blog/?p=10379",
+          "date": "2026-11-25",
+          "supports": "reported"
+        }
+      ],
+      "timeline": [
+        { "date": "2026-11-25", "status": "reported", "note": "Mentioned on Shtetl-Optimized as a preprint by Yupan Liu with AI help." }
+      ]
+    }
+  ],
+  "openProblems": [
+    {
+      "id": "p-vs-np",
+      "name": "P versus NP",
+      "field": "algorithms",
+      "statement": "If a solution to a problem can be checked quickly, can it also always be found quickly?",
+      "note": "",
+      "noteUrl": "",
+      "checked": "2026-11-27"
+    },
+    {
+      "id": "navier-stokes",
+      "name": "Navier–Stokes existence and smoothness",
+      "field": "other",
+      "statement": "Do the equations of fluid motion in three dimensions always have smooth, well-behaved solutions, or can they break down?",
+      "note": "A solution has been claimed: OpenAI presented one on 8 September 2026. It is not treated here as solved, because it has not been accepted.",
+      "noteUrl": "https://en.wikipedia.org/wiki/Millennium_Prize_Problems",
+      "checked": "2026-11-27"
+    },
+    {
+      "id": "hodge-conjecture",
+      "name": "Hodge conjecture",
+      "field": "other",
+      "statement": "Can certain topological features of smooth shapes defined by polynomial equations always be built from smaller shapes defined by polynomial equations?",
+      "note": "A special case (CM abelian varieties) is claimed in OpenAI's manuscript collection. The general conjecture is not claimed there.",
+      "noteUrl": "https://github.com/openai/math/blob/main/CONTENTS.md",
+      "checked": "2026-11-27"
+    },
+    {
+      "id": "birch-swinnerton-dyer",
+      "name": "Birch and Swinnerton-Dyer conjecture",
+      "field": "number theory",
+      "statement": "Does the behaviour of one particular function tell you how many rational solutions an elliptic curve equation has?",
+      "note": "Partial cases are claimed in OpenAI's manuscript collection. The full conjecture is not claimed there.",
+      "noteUrl": "https://github.com/openai/math/blob/main/CONTENTS.md",
+      "checked": "2026-11-27"
+    },
+    {
+      "id": "yang-mills-mass-gap",
+      "name": "Yang–Mills existence and mass gap",
+      "field": "other",
+      "statement": "Can the quantum field theory behind particle physics be built rigorously, and does its lightest particle have a mass above zero?",
+      "note": "The existence part has been claimed by OpenAI. The mass gap part has not.",
+      "noteUrl": "https://en.wikipedia.org/wiki/Millennium_Prize_Problems",
+      "checked": "2026-11-27"
+    },
+    {
+      "id": "twin-primes",
+      "name": "Twin prime conjecture",
+      "field": "number theory",
+      "statement": "Are there infinitely many pairs of primes that differ by 2, such as 11 and 13?",
+      "note": "",
+      "noteUrl": "",
+      "checked": "2026-11-27"
+    },
+    {
+      "id": "goldbach",
+      "name": "Goldbach conjecture",
+      "field": "number theory",
+      "statement": "Is every even number greater than 2 the sum of two primes?",
+      "note": "",
+      "noteUrl": "",
+      "checked": "2026-11-27"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ProofWatch</title>
+  <meta name="description" content="Major math and theoretical computer science results made by or with AI, and how well verified each one is.">
+  <link rel="alternate" type="application/rss+xml" title="ProofWatch" href="feed.xml">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css"
+        integrity="sha256-GQlRJzV+1tKf4KY6awAMkTqJ9/GWO3Zd03Fel8mFLnU=" crossorigin="anonymous">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>
+    // Apply a saved light/dark choice before the page paints.
+    try {
+      var saved = localStorage.getItem('proofwatch-theme');
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <button type="button" class="skip" id="skip">Skip to content</button>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#">ProofWatch</a>
+      <nav aria-label="Main">
+        <a href="#" data-nav="results">Results</a>
+        <a href="#open" data-nav="open">Still open</a>
+        <a href="#how" data-nav="how">How we verify</a>
+      </nav>
+      <button type="button" class="button small" id="theme">Light / dark</button>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <p>Loading…</p>
+    <noscript><p>ProofWatch needs JavaScript. The raw data is in <a href="data/results.json">data/results.json</a>.</p></noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <ul class="honesty">
+        <li>ProofWatch reports the status of claims; it does not judge whether a proof is correct.</li>
+        <li>A status is never upgraded without a source link.</li>
+        <li>“AI-generated” and “AI-assisted” are kept separate.</li>
+      </ul>
+      <p>
+        <span id="updated"></span>
+        · <a href="data/results.json">Data (JSON)</a>
+        · <a href="feed.xml">RSS</a>
+      </p>
+      <p id="suggest-footer"></p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js"
+          integrity="sha256-6NiFUFlJ86X0q91d0NU2lr0Tca0m/79PMQ3Nd8jNrok=" crossorigin="anonymous" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/auto-render.min.js"
+          integrity="sha256-u1PrlTOUUxquNv3VNwZcQkTrhUKQGjzpFGAdkyZ1uKw=" crossorigin="anonymous" defer></script>
+  <script src="assets/ladder.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
