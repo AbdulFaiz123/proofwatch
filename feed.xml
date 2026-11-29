@@ -5,46 +5,46 @@
     <link>https://abdulfaiz123.github.io/proofwatch/</link>
     <description>Major mathematics and theoretical computer science results made by or with AI, and how well verified each one is.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 GMT</lastBuildDate>
     <item>
-      <title>[Reported] VP ≠ VNP</title>
-      <link>https://abdulfaiz123.github.io/proofwatch/#vp-neq-vnp</link>
-      <guid isPermaLink="false">proofwatch:vp-neq-vnp:reported</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <category>algebraic complexity</category>
-      <description>Status: Reported. Reported proofs that some families of polynomials are fundamentally harder to compute than they are to describe. This is the algebraic cousin of the famous P versus NP question.</description>
-    </item>
-    <item>
-      <title>[Reported] The matrix multiplication exponent ω equals exactly 9/4</title>
+      <title>[Lean-verified] The matrix multiplication exponent ω equals exactly 9/4</title>
       <link>https://abdulfaiz123.github.io/proofwatch/#matrix-multiplication-exponent</link>
-      <guid isPermaLink="false">proofwatch:matrix-multiplication-exponent:reported</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">proofwatch:matrix-multiplication-exponent:lean-verified</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
       <category>algebraic complexity</category>
-      <description>Status: Reported. OpenAI is reported to claim that the fastest possible way to multiply two n × n matrices takes about n^{9/4} = n^{2.25} steps. The new part is a matching lower bound: no method can do essentially better.</description>
+      <description>Status: Lean-verified. OpenAI has published a proof that the fastest possible way to multiply two n × n matrices takes about n^{9/4} = n^{2.25} steps, with a computer-checkable version. The new part is a matching lower bound: no method can do essentially better.</description>
     </item>
     <item>
-      <title>[Reported] Matching bounds on linear gates for the Fourier transform</title>
+      <title>[Lean-verified] Matching bounds on linear gates for the Fourier transform</title>
       <link>https://abdulfaiz123.github.io/proofwatch/#fourier-transform-linear-gates</link>
-      <guid isPermaLink="false">proofwatch:fourier-transform-linear-gates:reported</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">proofwatch:fourier-transform-linear-gates:lean-verified</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
       <category>algebraic complexity</category>
-      <description>Status: Reported. A reported OpenAI paper pins down how many basic linear operations are needed to compute the Fourier transform of N numbers: about N(log N)^{1/2+o(1)}. It gives both a faster method and a proof that you cannot do essentially better.</description>
+      <description>Status: Lean-verified. An OpenAI paper, with a computer-checkable version, pins down how many basic linear operations are needed to compute the Fourier transform of N numbers: about N(log N)^{1/2+o(1)}. It gives both a faster method and a proof that you cannot do essentially better.</description>
     </item>
     <item>
-      <title>[Reported] A proof of the Riemann Hypothesis</title>
-      <link>https://abdulfaiz123.github.io/proofwatch/#riemann-hypothesis</link>
-      <guid isPermaLink="false">proofwatch:riemann-hypothesis:reported</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <category>number theory</category>
-      <description>Status: Reported. Alpöge, with Anthropic, is reported to have proved the Riemann Hypothesis. It says that all the non-trivial zeros of the Riemann zeta function lie on one line, Re(s) = 1/2.</description>
+      <title>[Lean-verified] VP ≠ VNP</title>
+      <link>https://abdulfaiz123.github.io/proofwatch/#vp-neq-vnp</link>
+      <guid isPermaLink="false">proofwatch:vp-neq-vnp:lean-verified</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <category>algebraic complexity</category>
+      <description>Status: Lean-verified. Anthropic and OpenAI have each published a proof that some families of polynomials are fundamentally harder to compute than they are to describe, both with computer-checkable versions. This is the algebraic cousin of the famous P versus NP question, and does not settle it.</description>
     </item>
     <item>
-      <title>[Reported] QIP(2) = PSPACE</title>
+      <title>[Claimed] QIP(2) = PSPACE</title>
       <link>https://abdulfaiz123.github.io/proofwatch/#qip2-equals-pspace</link>
-      <guid isPermaLink="false">proofwatch:qip2-equals-pspace:reported</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">proofwatch:qip2-equals-pspace:claimed</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
       <category>quantum complexity</category>
-      <description>Status: Reported. A preprint by Yupan Liu, written with AI help, is reported to show that quantum proof systems with just two messages are as powerful as ones with many messages. Both capture exactly the problems solvable with a polynomial amount of memory.</description>
+      <description>Status: Claimed. A preprint by Yupan Liu, written with AI help, says quantum proof systems with just two messages are as powerful as ones with many messages. Both capture exactly the problems solvable with a polynomial amount of memory.</description>
+    </item>
+    <item>
+      <title>[Expert-reviewed] A proof of the Riemann Hypothesis</title>
+      <link>https://abdulfaiz123.github.io/proofwatch/#riemann-hypothesis</link>
+      <guid isPermaLink="false">proofwatch:riemann-hypothesis:expert-reviewed</guid>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
+      <category>number theory</category>
+      <description>Status: Expert-reviewed. Levent Alpöge, working with Claude, published a computer-checkable proof of the Riemann Hypothesis, also covering its extension to Dirichlet L-functions. The hypothesis says that all the non-trivial zeros of the Riemann zeta function lie on one line, Re(s) = 1/2.</description>
     </item>
   </channel>
 </rss>

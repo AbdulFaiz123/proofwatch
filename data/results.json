@@ -4,26 +4,35 @@
     "description": "Major mathematics and theoretical computer science results made by or with AI, and how well verified each one is.",
     "url": "https://abdulfaiz123.github.io/proofwatch/",
     "repo": "AbdulFaiz123/proofwatch",
-    "lastUpdated": "2026-11-27"
+    "lastUpdated": "2026-11-28"
   },
   "results": [
     {
       "id": "vp-neq-vnp",
       "title": "VP ≠ VNP",
       "titleMath": "$\\mathsf{VP} \\neq \\mathsf{VNP}$",
-      "summary": "Reported proofs that some families of polynomials are fundamentally harder to compute than they are to describe. This is the algebraic cousin of the famous P versus NP question.",
+      "summary": "Anthropic and OpenAI have each published a proof that some families of polynomials are fundamentally harder to compute than they are to describe, both with computer-checkable versions. This is the algebraic cousin of the famous P versus NP question, and does not settle it.",
       "whyItMatters": "It would be a central lower bound in complexity theory: a proof that certain computations cannot be done efficiently by arithmetic circuits.",
       "field": "algebraic complexity",
       "problemAge": "TODO",
-      "aiInvolvement": "TODO",
+      "aiInvolvement": "AI-generated proof",
       "who": {
-        "labs": ["OpenAI", "Anthropic"],
-        "model": "TODO",
-        "humans": ["TODO"]
+        "labs": [
+          "OpenAI",
+          "Anthropic"
+        ],
+        "model": "Unnamed internal research models (an Anthropic Claude model; an OpenAI model)",
+        "humans": [
+          "TODO"
+        ]
       },
-      "dateReported": "2026-11-25",
-      "status": "reported",
-      "disputed": { "flag": false, "reason": "", "url": "" },
+      "dateReported": "2026-11-23",
+      "status": "lean-verified",
+      "disputed": {
+        "flag": false,
+        "reason": "",
+        "url": ""
+      },
       "sources": [
         {
           "type": "blog",
@@ -31,29 +40,74 @@
           "url": "https://scottaaronson.blog/?p=10379",
           "date": "2026-11-25",
           "supports": "reported"
+        },
+        {
+          "type": "preprint",
+          "title": "Claude (Anthropic), “VP ≠ VNP over every field”",
+          "url": "https://github.com/anthropics/formal-math/blob/vp-vnp/vp-vnp/paper.pdf",
+          "date": "2026-11-23",
+          "supports": "claimed"
+        },
+        {
+          "type": "preprint",
+          "title": "OpenAI, “VP and VNP are different”",
+          "url": "https://github.com/openai/math/blob/main/preprints/VP-and-VNP-are-different-November-23-2026/paper.pdf",
+          "date": "2026-11-23",
+          "supports": "claimed"
+        },
+        {
+          "type": "lean-repo",
+          "title": "Anthropic Lean 4 formalization (anthropics/formal-math)",
+          "url": "https://github.com/anthropics/formal-math/tree/vp-vnp/vp-vnp",
+          "date": "2026-11-23",
+          "supports": "lean-verified"
+        },
+        {
+          "type": "lean-repo",
+          "title": "OpenAI Lean proof of the separation (openai/math)",
+          "url": "https://github.com/openai/math/blob/main/lean/OAI/Computability/VPVNP/ClassSeparation.lean",
+          "date": "2026-11-23",
+          "supports": "lean-verified"
         }
       ],
       "timeline": [
-        { "date": "2026-11-25", "status": "reported", "note": "Mentioned on Shtetl-Optimized as proved by both OpenAI and Anthropic." }
+        {
+          "date": "2026-11-23",
+          "status": "claimed",
+          "note": "Anthropic and OpenAI each published a manuscript."
+        },
+        {
+          "date": "2026-11-23",
+          "status": "lean-verified",
+          "note": "Both published Lean proofs. Anthropic states that no human mathematician has checked its proof."
+        }
       ]
     },
     {
       "id": "matrix-multiplication-exponent",
       "title": "The matrix multiplication exponent ω equals exactly 9/4",
       "titleMath": "The matrix multiplication exponent is exactly $\\omega = 9/4$",
-      "summary": "OpenAI is reported to claim that the fastest possible way to multiply two $n \\times n$ matrices takes about $n^{9/4} = n^{2.25}$ steps. The new part is a matching lower bound: no method can do essentially better.",
+      "summary": "OpenAI has published a proof that the fastest possible way to multiply two $n \\times n$ matrices takes about $n^{9/4} = n^{2.25}$ steps, with a computer-checkable version. The new part is a matching lower bound: no method can do essentially better.",
       "whyItMatters": "Matrix multiplication sits inside a huge number of algorithms, and the true value of $\\omega$ has been a central open question about how fast they can be.",
       "field": "algebraic complexity",
       "problemAge": "Studied since the late 1960s",
-      "aiInvolvement": "TODO",
+      "aiInvolvement": "AI-generated proof",
       "who": {
-        "labs": ["OpenAI"],
-        "model": "TODO",
-        "humans": ["TODO"]
+        "labs": [
+          "OpenAI"
+        ],
+        "model": "Unnamed internal OpenAI model",
+        "humans": [
+          "TODO"
+        ]
       },
-      "dateReported": "2026-11-25",
-      "status": "reported",
-      "disputed": { "flag": false, "reason": "", "url": "" },
+      "dateReported": "2026-11-24",
+      "status": "lean-verified",
+      "disputed": {
+        "flag": false,
+        "reason": "",
+        "url": ""
+      },
       "sources": [
         {
           "type": "blog",
@@ -61,29 +115,60 @@
           "url": "https://scottaaronson.blog/?p=10379",
           "date": "2026-11-25",
           "supports": "reported"
+        },
+        {
+          "type": "preprint",
+          "title": "OpenAI, “The matrix multiplication exponent is nine fourths”",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+          "date": "2026-11-24",
+          "supports": "claimed"
+        },
+        {
+          "type": "lean-repo",
+          "title": "OpenAI Lean proof of the square exponent 9/4 (openai/math)",
+          "url": "https://github.com/openai/math/blob/main/lean/OAI/LinearAlgebra/SpectralBooks/ExactExponent.lean",
+          "date": "2026-11-24",
+          "supports": "lean-verified"
         }
       ],
       "timeline": [
-        { "date": "2026-11-25", "status": "reported", "note": "Mentioned on Shtetl-Optimized as claimed by OpenAI." }
+        {
+          "date": "2026-11-24",
+          "status": "claimed",
+          "note": "OpenAI published the manuscript."
+        },
+        {
+          "date": "2026-11-24",
+          "status": "lean-verified",
+          "note": "Lean proof published for circuits without division, over every field. No independent expert check is linked yet."
+        }
       ]
     },
     {
       "id": "fourier-transform-linear-gates",
       "title": "Matching bounds on linear gates for the Fourier transform",
       "titleMath": "Matching bounds on linear gates for the Fourier transform: $N(\\log N)^{1/2+o(1)}$",
-      "summary": "A reported OpenAI paper pins down how many basic linear operations are needed to compute the Fourier transform of $N$ numbers: about $N(\\log N)^{1/2+o(1)}$. It gives both a faster method and a proof that you cannot do essentially better.",
+      "summary": "An OpenAI paper, with a computer-checkable version, pins down how many basic linear operations are needed to compute the Fourier transform of $N$ numbers: about $N(\\log N)^{1/2+o(1)}$. It gives both a faster method and a proof that you cannot do essentially better.",
       "whyItMatters": "The Fourier transform is used throughout signal processing and computing, and the standard fast algorithm (the FFT) uses on the order of $N \\log N$ operations.",
       "field": "algebraic complexity",
       "problemAge": "TODO",
-      "aiInvolvement": "TODO",
+      "aiInvolvement": "AI-generated proof",
       "who": {
-        "labs": ["OpenAI"],
-        "model": "TODO",
-        "humans": ["TODO"]
+        "labs": [
+          "OpenAI"
+        ],
+        "model": "Unnamed internal OpenAI model",
+        "humans": [
+          "TODO"
+        ]
       },
-      "dateReported": "2026-11-25",
-      "status": "reported",
-      "disputed": { "flag": false, "reason": "", "url": "" },
+      "dateReported": "2026-11-24",
+      "status": "lean-verified",
+      "disputed": {
+        "flag": false,
+        "reason": "",
+        "url": ""
+      },
       "sources": [
         {
           "type": "blog",
@@ -91,59 +176,147 @@
           "url": "https://scottaaronson.blog/?p=10379",
           "date": "2026-11-25",
           "supports": "reported"
+        },
+        {
+          "type": "preprint",
+          "title": "OpenAI, “The logarithmic exponent of finite Fourier transforms”",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/paper.pdf",
+          "date": "2026-11-24",
+          "supports": "claimed"
+        },
+        {
+          "type": "lean-repo",
+          "title": "OpenAI Lean proof of the upper and lower bounds (openai/math)",
+          "url": "https://github.com/openai/math/blob/main/lean/OAI/LinearAlgebra/FiniteFourier/Main.lean",
+          "date": "2026-11-24",
+          "supports": "lean-verified"
         }
       ],
       "timeline": [
-        { "date": "2026-11-25", "status": "reported", "note": "Mentioned on Shtetl-Optimized as an OpenAI release." }
+        {
+          "date": "2026-11-24",
+          "status": "claimed",
+          "note": "OpenAI published the manuscript."
+        },
+        {
+          "date": "2026-11-24",
+          "status": "lean-verified",
+          "note": "Lean proof of both bounds published. No independent expert check is linked yet."
+        }
       ]
     },
     {
       "id": "riemann-hypothesis",
       "title": "A proof of the Riemann Hypothesis",
       "titleMath": "A proof of the Riemann Hypothesis",
-      "summary": "Alpöge, with Anthropic, is reported to have proved the Riemann Hypothesis. It says that all the non-trivial zeros of the Riemann zeta function lie on one line, $\\mathrm{Re}(s) = \\tfrac12$.",
+      "summary": "Levent Alpöge, working with Claude, published a computer-checkable proof of the Riemann Hypothesis, also covering its extension to Dirichlet L-functions. The hypothesis says that all the non-trivial zeros of the Riemann zeta function lie on one line, $\\mathrm{Re}(s) = \\tfrac12$.",
       "whyItMatters": "The zeros of the zeta function control how prime numbers are spread out, and many theorems in number theory have been proved only on the assumption that the hypothesis is true.",
       "field": "number theory",
       "problemAge": "Open since 1859",
       "aiInvolvement": "TODO",
       "who": {
-        "labs": ["Anthropic"],
-        "model": "TODO",
-        "humans": ["Alpöge"]
+        "labs": [
+          "Anthropic"
+        ],
+        "model": "Claude",
+        "humans": [
+          "Alpöge"
+        ]
       },
-      "dateReported": "2026-11-25",
-      "status": "reported",
-      "disputed": { "flag": false, "reason": "", "url": "" },
+      "dateReported": "2026-11-20",
+      "status": "expert-reviewed",
+      "disputed": {
+        "flag": false,
+        "reason": "",
+        "url": ""
+      },
       "sources": [
+        {
+          "type": "blog",
+          "title": "Scott Aaronson, “The stochastic parrots have apparently proved the Riemann Hypothesis”",
+          "url": "https://scottaaronson.blog/?p=10344",
+          "date": "2026-11-20",
+          "supports": "reported"
+        },
         {
           "type": "blog",
           "title": "Scott Aaronson, “HOLY SHIT HOLY SHIT HOLY SHIT HOLY SHIT” (Shtetl-Optimized)",
           "url": "https://scottaaronson.blog/?p=10379",
           "date": "2026-11-25",
           "supports": "reported"
+        },
+        {
+          "type": "preprint",
+          "title": "Levent Alpöge, announcement note",
+          "url": "https://alpo.ge/remark.pdf",
+          "date": "2026-11-20",
+          "supports": "claimed"
+        },
+        {
+          "type": "lean-repo",
+          "title": "Mirror of the published Lean proof, used for independent checks",
+          "url": "https://github.com/Deicyde/riemann-hypothesis",
+          "date": "2026-11-20",
+          "supports": "lean-verified"
+        },
+        {
+          "type": "expert-comment",
+          "title": "Lean FRO and Mathlib Initiative, joint statement",
+          "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+          "date": "2026-11-21",
+          "supports": "expert-reviewed"
+        },
+        {
+          "type": "expert-comment",
+          "title": "Andrew Sutherland (MIT), verification files and logs",
+          "url": "https://math.mit.edu/~drew/grh/",
+          "date": "2026-11-27",
+          "supports": "expert-reviewed"
         }
       ],
       "timeline": [
-        { "date": "2026-11-25", "status": "reported", "note": "Mentioned on Shtetl-Optimized as an Alpöge/Anthropic proof." }
+        {
+          "date": "2026-11-20",
+          "status": "claimed",
+          "note": "Alpöge announced the proof, found working with Claude."
+        },
+        {
+          "date": "2026-11-20",
+          "status": "lean-verified",
+          "note": "Lean code published with the announcement."
+        },
+        {
+          "date": "2026-11-21",
+          "status": "expert-reviewed",
+          "note": "Lean FRO and Mathlib Initiative certified the formal statement and proof. This checks the Lean proof; it is not a human explanation of the argument."
+        }
       ]
     },
     {
       "id": "qip2-equals-pspace",
       "title": "QIP(2) = PSPACE",
       "titleMath": "$\\mathsf{QIP}(2) = \\mathsf{PSPACE}$",
-      "summary": "A preprint by Yupan Liu, written with AI help, is reported to show that quantum proof systems with just two messages are as powerful as ones with many messages. Both capture exactly the problems solvable with a polynomial amount of memory.",
+      "summary": "A preprint by Yupan Liu, written with AI help, says quantum proof systems with just two messages are as powerful as ones with many messages. Both capture exactly the problems solvable with a polynomial amount of memory.",
       "whyItMatters": "It would settle how much power two-message quantum interactive proofs have, a basic question about what quantum communication adds to verification.",
       "field": "quantum complexity",
       "problemAge": "TODO",
       "aiInvolvement": "AI-assisted",
       "who": {
-        "labs": ["TODO"],
+        "labs": [
+          "EPFL"
+        ],
         "model": "TODO",
-        "humans": ["Yupan Liu"]
+        "humans": [
+          "Yupan Liu"
+        ]
       },
-      "dateReported": "2026-11-25",
-      "status": "reported",
-      "disputed": { "flag": false, "reason": "", "url": "" },
+      "dateReported": "2026-11-23",
+      "status": "claimed",
+      "disputed": {
+        "flag": false,
+        "reason": "",
+        "url": ""
+      },
       "sources": [
         {
           "type": "blog",
@@ -151,10 +324,21 @@
           "url": "https://scottaaronson.blog/?p=10379",
           "date": "2026-11-25",
           "supports": "reported"
+        },
+        {
+          "type": "preprint",
+          "title": "Yupan Liu, “Two messages suffice for quantum interactive proof systems” (arXiv:2611.31236)",
+          "url": "https://arxiv.org/abs/2611.31236",
+          "date": "2026-11-23",
+          "supports": "claimed"
         }
       ],
       "timeline": [
-        { "date": "2026-11-25", "status": "reported", "note": "Mentioned on Shtetl-Optimized as a preprint by Yupan Liu with AI help." }
+        {
+          "date": "2026-11-23",
+          "status": "claimed",
+          "note": "Preprint posted to arXiv, disclosing interactive use of large language models."
+        }
       ]
     }
   ],
